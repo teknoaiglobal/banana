@@ -1,0 +1,5 @@
+{
+  "name": "AI Banana Image Generator",
+  "description": "An AI-powered application that generates unique images of bananas based on user prompts. Users must log in with their Google account to access the generator.",
+  "requestFramePermissions": []
+}
